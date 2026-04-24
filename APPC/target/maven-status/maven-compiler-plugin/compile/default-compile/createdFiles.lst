@@ -1,0 +1,5 @@
+br/com/appc/util/MessageHelper.class
+br/com/appc/service/OrdemProducaoService.class
+br/com/appc/action/botaoAcao/GerarOrdemProducaoAcao.class
+br/com/appc/service/OrdemProducaoService$ParametrosOP.class
+br/com/appc/sankhya/producao/GerarOrdemProducaoAcao.class
